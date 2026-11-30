@@ -20,13 +20,11 @@ Görüntü Seç ile dosya aç veya Kamera Başlat'a tıkla. Görüntüde tek yü
 
 `FaceModel` Haar sınıflandırıcısıyla yüzleri algılar ve normalize edilmiş yüz bölgelerini LBPH ile karşılaştırır. `MainForm` görüntüyü, dikdörtgenleri ve sonuçları gösterir.
 
-Demoyu yeniden oluşturmak için [Örnek A](docs/ornek-a.jpg) ve [Örnek B](docs/ornek-b.jpg) görsellerini sırayla yükleyip farklı etiketlerle ekleyebilirsin. İki portre ImageGen ile üretildi.
-
 ## Ekran görüntüleri
 
-![Görüntüde yüz algılama](docs/01.png)
+![Kamera görüntüsünde tek yüz algılama](docs/01.jpg)
 
-![İki etiketle tanıma](docs/02.png)
+![İki etiketle kamera oturumu](docs/02.jpg)
 
 ## Sınırlamalar ve geliştirme notları
 
